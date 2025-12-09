@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: intuitive-borg-5fb7770faa-srv
+spec:
+  selector:
+    app: intuitive-borg-5fb7770faa
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
